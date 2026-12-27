@@ -1,5 +1,7 @@
 # make-short: animated 3D Shorts with Claude Code
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Blender](https://img.shields.io/badge/Engine-Blender-F5792A?logo=blender&logoColor=white)](https://www.blender.org/) [![GitHub stars](https://img.shields.io/github/stars/abhijithmr226/animation-skill-claude?style=social)](https://github.com/abhijithmr226/animation-skill-claude) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 > **To install:** start a new Claude Code session, drag this zip in and send "Install this skill and everything it needs." Claude follows `INSTALL.md`.
 
 **What it makes.** Claude Code makes a 45–60 s animated YouTube Short from one idea, in one of two modes:
